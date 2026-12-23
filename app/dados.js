@@ -1,7 +1,7 @@
 /*
  * Dado que alimenta as abas Alerta e Registro.
  *
- * ARQUIVO AUTOGERADO por scripts/colher_aviso_poa.py em 2026-12-22T19:06:03Z.
+ * ARQUIVO AUTOGERADO por scripts/colher_aviso_poa.py em 2026-12-23T18:55:19Z.
  * NÃO edite à mão: a próxima colheita (.github/workflows/avisos.yml) sobrescreve.
  *
  * PROCEDÊNCIA — nada aqui é inventado. `aviso` é o aviso de chuva mais severo
@@ -23,14 +23,14 @@ window.VAND_DADOS = {
     "origem": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
     "nota": "Aviso real colhido da API de avisos do INMET. Campos originais, sem edicao, exceto vigencia (inicio/fim) e municipios_total, derivados. Recortado para Porto Alegre porque o prototipo nao tem geolocalizacao."
   },
-  "colhido_em": "2026-12-22T19:06:03Z",
+  "colhido_em": "2026-12-23T18:55:19Z",
   "aviso": {
-    "id": 56810,
+    "id": 56808,
     "descricao": "Tempestade",
     "severidade": "Perigo",
     "aviso_cor": "#F96602",
-    "inicio": "2026-12-22T09:00:00Z",
-    "fim": "2026-12-22T23:59:00Z",
+    "inicio": "2026-12-23T00:00:00Z",
+    "fim": "2026-12-23T23:59:00Z",
     "riscos": [
       "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos."
     ],
@@ -39,7 +39,7 @@ window.VAND_DADOS = {
       "Se possível, desligue aparelhos elétricos e quadro geral de energia. ",
       "Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193)."
     ],
-    "municipios_total": 641,
+    "municipios_total": 405,
     "municipio_exemplo": "Porto Alegre - RS",
     "geocode_exemplo": "4314902"
   },
